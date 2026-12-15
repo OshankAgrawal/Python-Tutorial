@@ -1,0 +1,1 @@
+This is a new 4th file created using the write() method with the append mode. It will append to any existing content in the file.

@@ -1,0 +1,3 @@
+However, there are three specific categories of characters, code points, and byte sequences that are excluded or considered invalid in UTF-8.
+
+ UTF-8 includes all 1,112,064 valid Unicode code points (from U+0000 to U+10FFFF), covering virtually every writing system, symbol, and emoji in use today. Rather than defining its own separate character set, it is an encoding format for the full Unicode standard.
