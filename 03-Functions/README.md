@@ -15,3 +15,8 @@ Organize Python code into reusable, readable units.
 ## Practice Tip
 
 Rewrite repeated code as a function and add descriptive parameter and function names.
+
+## Practice
+
+- [Functions Assignment](../Assignments/07-Functions-Assignment.ipynb)
+- [Functions Exercise](../Exercise/12-Functions.ipynb)

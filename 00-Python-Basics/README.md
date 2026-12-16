@@ -19,3 +19,9 @@ Learn the fundamental syntax and concepts used throughout Python.
 2. Run every example in sequence.
 3. Change variables and inputs to observe the result.
 4. Try creating your own examples for each concept.
+
+## Practice
+
+- [Basics Assignment](../Assignments/01-Basics-Assignment.ipynb)
+- [Basics Exercise 1](../Exercise/01-Basics.ipynb)
+- [Basics Exercise 2](../Exercise/02-Basics.ipynb)

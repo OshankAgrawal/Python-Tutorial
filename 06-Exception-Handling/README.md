@@ -11,3 +11,11 @@ Learn how to detect runtime errors and keep programs from terminating unexpected
 ## Practice Goal
 
 Add validation for the likely failure cases in your own programs instead of relying only on generic error handling.
+
+## Practice
+
+This module does not currently have a dedicated assignment or exercise notebook. Revisit these practice areas and add error handling:
+
+- [Basics Exercises](../Exercise/01-Basics.ipynb)
+- [Control Flow Exercises](../Exercise/04-loops.ipynb)
+- [File Handling Practice](../05-File-Handling/)

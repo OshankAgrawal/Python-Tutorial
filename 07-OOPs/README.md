@@ -18,3 +18,10 @@ Explore Python classes and objects through introductory examples and simple clas
 - Constructors
 - Instance behavior
 - Operator overloading
+
+## Practice
+
+- Modify [atm.py](./atm.py) to validate positive transactions and insufficient balances.
+- Improve [car.py](./car.py) to calculate or compare the speed of multiple cars.
+- Add subtraction, multiplication, and division examples to [fr.py](./fr.py).
+- Try the [Basic ATM System](../Projects/05-Basic-ATM-System/) as a larger console-project application.
