@@ -1,0 +1,1 @@
+However, there are three specific categories of characters, code points, and byte sequences that are excluded or considered invalid in UTF-8.

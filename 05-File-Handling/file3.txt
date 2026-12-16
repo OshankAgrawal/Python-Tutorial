@@ -1,0 +1,1 @@
+This is a new file created using the write() method. It will overwrite any existing content in the file.
