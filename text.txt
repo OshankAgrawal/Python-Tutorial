@@ -1,0 +1,25 @@
+#Function Project
+#1. Register a patient details in dictionary
+    #name,mobile no. ,address,doctor,date and time(create a these dictionary with patient id 101)
+    #Thanks for registering now you can proceed to your doctor.
+    #doctor will open your details and provide options to add medicine and quantity in dictionary like paracetomol is key and value is 8
+    #thanks now you can proceed to the pharmist
+    #pharmist can see the medicines only and make bill of it and in last print the bill on screen with al necessary details of patient
+#2. Generating Strong Password using Python by using random module
+#3. Email validation and password vallidation using function
+#5. Hospital management system and mysql
+#6. employee managemnet system and mysql
+#7. Bank management system  and mysql
+#8. billing management and invoice generated and mysql
+#9. invoice of restaurant generated software
+#10. student management system and mysql
+#20. face recognition and give its name face meatched you can performed operation.
+#21. AI Visual Inspection for Defect Identification on conveyor belt
+#11. Face recognition attendence management  system
+#12. parking count using computer vision
+#13. Drowiness detection system
+#14. Gender and age detection
+#15. face recognition hand recognition
+#16. Vehicle Counting and Classification
+#17. Count an human in a videos
+#18. Helmet and licence plate detection

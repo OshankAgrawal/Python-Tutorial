@@ -1,4 +1,4 @@
-class Car:
+class Car3:
     color = None
     top_speed = None
 

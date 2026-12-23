@@ -1,8 +1,11 @@
 class Fraction:
-    numerator = 0
-    denominator = 1
+    numerator = None
+    denominator = None
 
     def __init__(self, x, y):
+        if int(y) == 0:
+            raise ZeroDivisionError("Denominator cannot be zero")
+        
         self.numerator = int(x)
         self.denominator = int(y)
 

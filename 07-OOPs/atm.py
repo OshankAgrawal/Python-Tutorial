@@ -19,8 +19,11 @@ class ATM:
         entered_pin = input("Please enter your 4 digit PIN to deposit money: ")
         if entered_pin == self.pin:
             amount = float(input("Enter the amount to deposit: "))
-            self.balance += amount
-            print(f"Successfully deposited ${amount}. New balance is: ${self.balance}")
+            if amount < 0:
+                print("Amount should be gretater than zero")
+            else:
+                self.balance += amount
+                print(f"Successfully deposited ${amount}. New balance is: ${self.balance}")
         else:
             print("Incorrect PIN. Access denied.")
 
