@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="840" viewBox="0 0 1200 840" role="img" aria-labelledby="title desc">
+  <title id="title">Six concepts of OOPs</title>
+  <desc id="desc">A circular diagram with Object, Class, Inheritance, Polymorphism, Encapsulation and Abstraction around a central OOPs circle.</desc>
+  <rect width="1200" height="840" rx="24" fill="#ffffff"/>
+  <circle cx="600" cy="420" r="300" fill="none" stroke="#e1e8ed" stroke-width="2" stroke-dasharray="6 8"/>
+  <g stroke="#a6b7c8" stroke-width="3" stroke-linecap="round">
+    <path d="M600 420 L600 112 M600 420 L955 260 M600 420 L955 580 M600 420 L600 728 M600 420 L245 580 M600 420 L245 260"/>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
+    <circle cx="600" cy="420" r="113" fill="#193a56" stroke="#dbe8f1" stroke-width="9"/>
+    <text x="600" y="415" font-size="52" font-weight="bold" fill="#ffffff">OOPs</text>
+    <text x="600" y="447" font-size="16" fill="#d9e7f2">Object-Oriented</text>
+    <text x="600" y="467" font-size="16" fill="#d9e7f2">Programming</text>
+    <g transform="translate(600 112)">
+      <rect x="-196" y="-58" width="392" height="116" rx="20" fill="#e7f2ff" stroke="#3774b5" stroke-width="2"/>
+      <text y="-5" font-size="26" font-weight="bold" fill="#245b92">Object</text>
+      <text y="26" font-size="18" fill="#23374a">An instance of a class.</text>
+    </g>
+    <g transform="translate(955 260)">
+      <rect x="-196" y="-58" width="392" height="116" rx="20" fill="#e9f7ee" stroke="#37895b" stroke-width="2"/>
+      <text y="-5" font-size="26" font-weight="bold" fill="#256641">Class</text>
+      <text y="26" font-size="18" fill="#23374a">A blueprint for creating objects.</text>
+    </g>
+    <g transform="translate(955 580)">
+      <rect x="-196" y="-58" width="392" height="116" rx="20" fill="#f1eaff" stroke="#8b62bb" stroke-width="2"/>
+      <text y="-5" font-size="26" font-weight="bold" fill="#68459c">Inheritance</text>
+      <text y="26" font-size="18" fill="#23374a">Reuses behavior from another class.</text>
+    </g>
+    <g transform="translate(600 728)">
+      <rect x="-196" y="-58" width="392" height="116" rx="20" fill="#fff2da" stroke="#c18b2c" stroke-width="2"/>
+      <text y="-5" font-size="26" font-weight="bold" fill="#9b6112">Polymorphism</text>
+      <text y="26" font-size="18" fill="#23374a">One interface, different behaviors.</text>
+    </g>
+    <g transform="translate(245 580)">
+      <rect x="-196" y="-58" width="392" height="116" rx="20" fill="#fce9ec" stroke="#bc687b" stroke-width="2"/>
+      <text y="-5" font-size="26" font-weight="bold" fill="#a24b64">Encapsulation</text>
+      <text y="26" font-size="18" fill="#23374a">Bundles data and controls access to it.</text>
+    </g>
+    <g transform="translate(245 260)">
+      <rect x="-196" y="-58" width="392" height="116" rx="20" fill="#e4f8f7" stroke="#2d9795" stroke-width="2"/>
+      <text y="-5" font-size="26" font-weight="bold" fill="#217975">Abstraction</text>
+      <text y="26" font-size="18" fill="#23374a">Hides unnecessary implementation details.</text>
+    </g>
+  </g>
+</svg>
