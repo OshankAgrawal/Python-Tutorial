@@ -1,48 +1,6 @@
-<div align="center">
-
-<!-- Neumorphism Email Validator Pipeline SVG -->
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="210" viewBox="0 0 880 210" role="img" aria-label="Email Validation Pipeline Diagram">
-  <defs>
-    <filter id="neu-out" x="-15%" y="-15%" width="140%" height="140%">
-      <feDropShadow dx="-5" dy="-5" stdDeviation="6" flood-color="#ffffff" flood-opacity="0.9"/>
-      <feDropShadow dx="5" dy="5" stdDeviation="6" flood-color="#a3b1c6" flood-opacity="0.62"/>
-    </filter>
-    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#e7ecf3"/>
-      <stop offset="100%" stop-color="#d8dfe9"/>
-    </linearGradient>
-  </defs>
-
-  <rect width="880" height="210" rx="24" fill="url(#bg)"/>
-  <g font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">
-    <text x="40" y="44" font-size="20" font-weight="700" fill="#2d3748">Project 01 · Email Validation System</text>
-    <text x="40" y="64" font-size="12.5" fill="#5b6b82">Rule-based email format validation pipeline</text>
-
-    <line x1="120" y1="130" x2="760" y2="130" stroke="#b9c5d6" stroke-width="3.5" stroke-linecap="round"/>
-
-    <rect x="40" y="96" width="140" height="68" rx="16" fill="#e0e5ec" filter="url(#neu-out)"/>
-    <text x="110" y="126" text-anchor="middle" font-size="13" font-weight="700" fill="#3776ab">1. Input</text>
-    <text x="110" y="145" text-anchor="middle" font-size="11" fill="#5b6b82">Read email</text>
-
-    <rect x="205" y="96" width="140" height="68" rx="16" fill="#e0e5ec" filter="url(#neu-out)"/>
-    <text x="275" y="126" text-anchor="middle" font-size="13" font-weight="700" fill="#d97706">2. Empty?</text>
-    <text x="275" y="145" text-anchor="middle" font-size="11" fill="#5b6b82">Reject blank</text>
-
-    <rect x="370" y="96" width="140" height="68" rx="16" fill="#e0e5ec" filter="url(#neu-out)"/>
-    <text x="440" y="126" text-anchor="middle" font-size="13" font-weight="700" fill="#6366f1">3. Count "@"</text>
-    <text x="440" y="145" text-anchor="middle" font-size="11" fill="#5b6b82">Exactly one @</text>
-
-    <rect x="535" y="96" width="140" height="68" rx="16" fill="#e0e5ec" filter="url(#neu-out)"/>
-    <text x="605" y="126" text-anchor="middle" font-size="13" font-weight="700" fill="#0d9488">4. Domain</text>
-    <text x="605" y="145" text-anchor="middle" font-size="11" fill="#5b6b82">Check format</text>
-
-    <rect x="700" y="96" width="140" height="68" rx="16" fill="#e0e5ec" filter="url(#neu-out)"/>
-    <text x="770" y="126" text-anchor="middle" font-size="13" font-weight="700" fill="#10b981">5. Result</text>
-    <text x="770" y="145" text-anchor="middle" font-size="11" fill="#5b6b82">Valid / Invalid</text>
-  </g>
-</svg>
-
-</div>
+<p align="center">
+  <img src="../../assets/project-01-email-validator.svg" alt="Email Validation Pipeline Diagram" width="100%" />
+</p>
 
 # Email Validation System
 
